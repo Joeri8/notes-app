@@ -27,7 +27,7 @@ export default function App() {
   return (
     <div className="container">
       <header>
-        <h1>Notes App</h1>
+        <h1>Notes App v1.1</h1>
 
         <nav>
           <button onClick={() => setPage("home")}>
