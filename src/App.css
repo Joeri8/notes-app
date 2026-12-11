@@ -1,0 +1,63 @@
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+header {
+  margin-bottom: 25px;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+textarea {
+  min-height: 100px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  resize: vertical;
+  font: inherit;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.note {
+  background: #f4f4f4;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  overflow-wrap: anywhere;
+}
+
+.delete-button {
+  background: #dc2626;
+}
